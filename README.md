@@ -7,6 +7,9 @@ IMDb ratings are a useful tool for movie fans to decide what to watch, but their
 
 Our project uses IMDb movie metadata, star ratings, and written reviews across three genres: Adventure, Horror, and Animation. We evaluate prediction accuracy across different time windows to determine how much early review data is needed to accurately predict a movie’s final rating.
 
+Models Implemented: Bayesian, LSTM, MLP
+
+
 ## Installation
 
 Required packages:
