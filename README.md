@@ -1,5 +1,5 @@
 # ML2_Project
-Predicting Long-Term Movie Performance Using Early Review Data
+Predicting Long-Term Movie Performance Using Early Review Data : 
 Sheryl Cheng, Angelia Loo, Sophia Shull
 
 ## Project Overview: 
